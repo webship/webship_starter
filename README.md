@@ -122,3 +122,7 @@ LAUNCH_URL=https://my-site.ddev.site DRUPAL_ADMIN_PASS='…' DRUPAL_EDITOR_PASS=
 
 `tests/README.md` has the full install, from a DDEV site to a green run, the test accounts the site build
 creates (the suite only logs in) and why one tag is left out.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.

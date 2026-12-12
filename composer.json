@@ -12,6 +12,12 @@
         }
     ],
     "keywords": ["Drupal", "recipe", "Display Builder", "UI Suite", "UIkit", "starter", "Webship"],
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://webship.co/sponsor"
+        }
+    ],
     "require": {
         "drupal/core": "^11.4 || ^12",
         "drupal/ui_suite_uikit": "^1.0.5",
