@@ -275,9 +275,11 @@ sources:
                                         - source_id: textfield
                                           source:
                                             value: One site for your software.
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<p class="uk-text-lead">Publish your products and releases, write the docs and answer your users, from one site you can restyle in a few clicks.</p>'
+                                  value:
+                                    value: '<p class="uk-text-lead">Publish your products and releases, write the docs and answer your users, from one site you can restyle in a few clicks.</p>'
+                                    format: display_builder_html
                               - source_id: component
                                 source:
                                   component:
@@ -326,9 +328,11 @@ sources:
                                             value: See the example product
                             column_2:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<img src="/sites/default/files/webship-starter/developer-laptop-code.jpg" width="1800" height="1200" alt="A developer writing code on a laptop." class="uk-border-rounded uk-box-shadow-medium">'
+                                  value:
+                                    value: '<img src="/sites/default/files/webship-starter/developer-laptop-code.jpg" width="1800" height="1200" alt="A developer writing code on a laptop." class="uk-border-rounded uk-box-shadow-medium">'
+                                    format: display_builder_html
           # 2. Three desks: products and releases, documentation, contact.
           - source_id: component
             source:
@@ -417,9 +421,11 @@ sources:
                                             value: Products and releases
                                       content:
                                         sources:
-                                        - source_id: textarea
+                                        - source_id: wysiwyg
                                           source:
-                                            value: '<p>A page for each product, with its releases and short release notes.</p><p><a href="/products">See the products</a></p>'
+                                            value:
+                                              value: '<p>A page for each product, with its releases and short release notes.</p><p><a href="/products">See the products</a></p>'
+                                              format: display_builder_html
                             column_2:
                               sources:
                               - source_id: component
@@ -459,9 +465,11 @@ sources:
                                             value: Documentation
                                       content:
                                         sources:
-                                        - source_id: textarea
+                                        - source_id: wysiwyg
                                           source:
-                                            value: '<p>Short guides that start with a path: install, first steps, answers.</p><p><a href="/docs">Read the docs</a></p>'
+                                            value:
+                                              value: '<p>Short guides that start with a path: install, first steps, answers.</p><p><a href="/docs">Read the docs</a></p>'
+                                              format: display_builder_html
                             column_3:
                               sources:
                               - source_id: component
@@ -501,9 +509,11 @@ sources:
                                             value: Contact desk
                                       content:
                                         sources:
-                                        - source_id: textarea
+                                        - source_id: wysiwyg
                                           source:
-                                            value: '<p>A help center with a short FAQ, and a contact form that routes every message.</p><p><a href="/support">Get support</a></p>'
+                                            value:
+                                              value: '<p>A help center with a short FAQ, and a contact form that routes every message.</p><p><a href="/support">Get support</a></p>'
+                                              format: display_builder_html
           # 3. The example product, with its latest release.
           - source_id: component
             source:
@@ -553,9 +563,11 @@ sources:
                           slots:
                             image:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<img src="/sites/default/files/webship-starter/team-planning-laptops.jpg" width="1800" height="1200" alt="Two people planning a project with laptops and printed notes." loading="lazy">'
+                                  value:
+                                    value: '<img src="/sites/default/files/webship-starter/team-planning-laptops.jpg" width="1800" height="1200" alt="Two people planning a project with laptops and printed notes." loading="lazy">'
+                                    format: display_builder_html
                             badge:
                               sources:
                               - source_id: component
@@ -580,9 +592,11 @@ sources:
                                   value: Marigold
                             content:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<p>A small open-source task board for teams. It is made up, so the product, docs and support pages have something to talk about. Replace it with your own.</p>'
+                                  value:
+                                    value: '<p>A small open-source task board for teams. It is made up, so the product, docs and support pages have something to talk about. Replace it with your own.</p>'
+                                    format: display_builder_html
                               - source_id: component
                                 source:
                                   component:
@@ -675,19 +689,25 @@ sources:
                           slots:
                             column_1:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<p class="uk-h3 uk-margin-small-bottom">1. Edit the pages</p><p>Change the words and the images of every page from Content.</p>'
+                                  value:
+                                    value: '<p class="uk-h3 uk-margin-small-bottom">1. Edit the pages</p><p>Change the words and the images of every page from Content.</p>'
+                                    format: display_builder_html
                             column_2:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<p class="uk-h3 uk-margin-small-bottom">2. Pick your colors</p><p>Set the colors and the font in the UI Skins settings of the theme.</p>'
+                                  value:
+                                    value: '<p class="uk-h3 uk-margin-small-bottom">2. Pick your colors</p><p>Set the colors and the font in the UI Skins settings of the theme.</p>'
+                                    format: display_builder_html
                             column_3:
                               sources:
-                              - source_id: textarea
+                              - source_id: wysiwyg
                                 source:
-                                  value: '<p class="uk-h3 uk-margin-small-bottom">3. Light or dark</p><p>Switch the color mode of the whole site with one setting.</p>'
+                                  value:
+                                    value: '<p class="uk-h3 uk-margin-small-bottom">3. Light or dark</p><p>Switch the color mode of the whole site with one setting.</p>'
+                                    format: display_builder_html
                     - source_id: component
                       source:
                         component:
@@ -744,9 +764,11 @@ sources:
                               - source_id: textfield
                                 source:
                                   value: Stay in the loop
-                    - source_id: textarea
+                    - source_id: wysiwyg
                       source:
-                        value: '<p>Get an email when a new release is out. No spam, unsubscribe any time.</p>'
+                        value:
+                          value: '<p>Get an email when a new release is out. No spam, unsubscribe any time.</p>'
+                          format: display_builder_html
                     - source_id: block
                       source:
                         plugin_id: webform_block
