@@ -41,7 +41,7 @@ composer:
     DRUPAL_CORE: "^12"
     # Modules without a Drupal 12 release yet: the Drupal Lenient Composer plugin lets them in;
     # webship/patches (require-dev) patches them, as on Webship sites.
-    _LENIENT_ALLOW_LIST: "ai_agents,ai_ckeditor,ai_provider_anthropic,ai_provider_huggingface,ai_provider_ollama,ai_provider_openai,antibot,automatic_updates,coffee,config_filter,config_ignore,config_import_single,config_rewrite,config_split,config_update,config_update_ui,display_builder_tools,editor_advanced_link,field_group,focal_point,friendly_captcha_challenge,friendlycaptcha,gemini_provider,google_analytics,google_tag,honeypot,klaro,klaro_js,login_emailusername,manage_display,media_remote_audio,media_remote_image,metatag,nouislider_js,rat,recaptcha_v3,sam,schema_metatag,seckit,security_review,smart_trim,tagify,tool,tool_ai_connector,user_redirect,view_password,views_bulk_edit,views_bulk_operations,webform,xmlsitemap,yoast_seo"
+    _LENIENT_ALLOW_LIST: "ai_agents,ai_provider_anthropic,ai_provider_huggingface,ai_provider_ollama,ai_provider_openai,antibot,automatic_updates,coffee,config_filter,config_ignore,config_import_single,config_rewrite,config_split,config_update,config_update_ui,display_builder_tools,editor_advanced_link,field_group,focal_point,friendly_captcha_challenge,friendlycaptcha,gemini_provider,google_analytics,google_tag,honeypot,klaro,klaro_js,login_emailusername,manage_display,media_remote_audio,media_remote_image,metatag,nouislider_js,rat,recaptcha_v3,sam,schema_metatag,seckit,security_review,smart_trim,tagify,tool,tool_ai_connector,user_redirect,view_password,views_bulk_edit,views_bulk_operations,webform,xmlsitemap,yoast_seo"
 
 # Install Drupal from the recipe, and check the result.
 .composer-base:
